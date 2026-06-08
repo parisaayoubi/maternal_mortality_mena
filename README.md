@@ -20,13 +20,11 @@ How have maternal mortality trends differed between conflict-affected and compar
 
 ## Data Source
 
-Data were obtained from Our World in Data, which publishes maternal mortality ratio estimates derived from the World Health Organization's Global Health Observatory.
+Data were obtained from Our World in Data's maternal mortality ratio dataset, which compiles estimates from the World Health Organization's Global Health Observatory.
 
 Maternal mortality ratio (MMR) is defined as the number of maternal deaths per 100,000 live births.
 
-The dataset used in this project covers the period from 2000 to 2023 and was downloaded through Our World in Data's public data repository. According to the dataset documentation, the underlying estimates originate from the World Health Organization's Global Health Observatory.
-
-All data cleaning, analysis, and visualization were conducted in R using the tidyverse package.
+This analysis includes annual estimates from 2000 to 2023. Data cleaning, processing, and visualization were conducted in R using the tidyverse package.
 
 ---
 
@@ -75,61 +73,35 @@ The overall trajectory is encouraging. Across much of MENA, maternal mortality f
 
 ### Persistent Differences Between Conflict-Affected and Comparison Countries
 
-Despite improvements in both groups, conflict-affected countries consistently exhibited higher maternal mortality ratios throughout the study period.
-
-The gap narrowed over time but never disappeared; countries affected by prolonged conflict began the study period with substantially higher mortality ratios and continued to experience poorer outcomes more than two decades later.
-
-This finding is consistent with existing evidence demonstrating that conflict can disrupt healthcare delivery through the destruction of infrastructure, displacement of health workers, interruptions in medical supply chains, and reduced access to emergency obstetric care.
+Despite improvements in both groups, conflict-affected countries consistently exhibited higher maternal mortality ratios throughout the study period. The gap narrowed over time but never disappeared; countries affected by prolonged conflict began the study period with substantially higher mortality ratios and continued to experience poorer outcomes more than two decades later. This finding is consistent with existing evidence demonstrating that conflict can disrupt healthcare delivery through the destruction of infrastructure, displacement of health workers, interruptions in medical supply chains, and reduced access to emergency obstetric care.
 
 ### The Influence of Yemen
 
-Among the countries included in the analysis, Yemen consistently reported the highest maternal mortality ratios.
-
-Its values remained substantially above those observed in Iraq, Libya, and Syria for much of the study period. Because the conflict-affected group contains only four countries, Yemen exerts considerable influence on group-level averages.
-
-At the same time, Yemen's trajectory reflects the cumulative consequences of prolonged conflict, humanitarian crisis, food insecurity, and health system deterioration.
+Among the countries included in the analysis, Yemen consistently reported the highest maternal mortality ratios. Its values remained substantially above those observed in Iraq, Libya, and Syria for much of the study period. Because the conflict-affected group contains only four countries, Yemen exerts considerable influence on group-level averages. At the same time, Yemen's trajectory reflects the cumulative consequences of prolonged conflict, humanitarian crisis, food insecurity, and health system deterioration.
 
 ### A Regional Increase Around 2020–2021
 
-One of the most notable findings in the dataset is a visible increase in maternal mortality around 2020–2021.
+One of the most notable findings in the dataset is a visible increase in maternal mortality around 2020–2021. The increase appears across multiple countries and is not limited to those experiencing active armed conflict. Jordan, Lebanon, Iran, Libya, and Syria all demonstrate varying degrees of upward movement during this period. This timing coincides with the COVID-19 pandemic.
 
-The increase appears across multiple countries and is not limited to those experiencing active armed conflict. Jordan, Lebanon, Iran, Libya, and Syria all demonstrate varying degrees of upward movement during this period.
-
-This timing coincides with the COVID-19 pandemic.
-
-Although this analysis cannot establish causation, the pattern suggests that disruptions associated with the pandemic may have temporarily reversed decades of progress in maternal health. Reduced healthcare access, delayed care-seeking, workforce shortages, and strained hospital systems likely affected maternal health outcomes across the region.
-
-What makes this pattern particularly striking is that it appears across countries with very different political and economic circumstances, suggesting the presence of a broader regional or global shock rather than a country-specific phenomenon.
+Although this analysis cannot establish causation, the pattern suggests that disruptions associated with the pandemic may have temporarily reversed decades of progress in maternal health. Reduced healthcare access, delayed care-seeking, workforce shortages, and strained hospital systems likely affected maternal health outcomes across the region. What makes this pattern particularly striking is that it appears across countries with very different political and economic circumstances, suggesting the presence of a broader regional or global shock rather than a country-specific phenomenon.
 
 ### Lebanon as an Intermediate Case
 
-Lebanon occupies a particularly interesting position within the dataset.
-
-Its maternal mortality trajectory remained substantially lower than those observed in Syria and Yemen, yet it experienced noticeable fluctuations during periods of political and economic instability. The country's trajectory serves as a reminder that health outcomes are shaped not only by warfare but also by economic collapse, governance crises, infrastructure failures, and prolonged institutional strain.
+Lebanon occupies a particularly interesting position within the dataset. Its maternal mortality trajectory remained substantially lower than those observed in Syria and Yemen, yet it experienced noticeable fluctuations during periods of political and economic instability. The country's trajectory serves as a reminder that health outcomes are shaped not only by warfare but also by economic collapse, governance crises, infrastructure failures, and prolonged institutional strain.
 
 ### Conflict Is Not the Sole Explanation
 
-The country-level analysis demonstrates substantial variation within both groups.
-
-Not all conflict-affected countries follow the same trajectory, nor do all comparison countries. This suggests that maternal mortality is influenced by a complex combination of factors, including conflict exposure, healthcare capacity, governance, economic conditions, demographic pressures, international assistance, and broader public health infrastructure.
-
-Conflict is therefore an important explanatory factor, but not a sufficient one.
+The country-level analysis demonstrates substantial variation within both groups. Not all conflict-affected countries follow the same trajectory, nor do all comparison countries. This suggests that maternal mortality is influenced by a complex combination of factors, including conflict exposure, healthcare capacity, governance, economic conditions, demographic pressures, international assistance, and broader public health infrastructure. Therefore, we find that conflict is an important explanatory factor, but not a sufficient one.
 
 ---
 
 ## The Absence of Palestine
 
-One of the most notable observations during data collection was the absence of Palestine from the dataset used in this analysis.
-
-Given Palestine's central role in discussions of conflict, displacement, humanitarian health, and regional politics, this omission warrants consideration.
+One of the most notable observations during data collection was the absence of Palestine from the dataset used in this analysis. Given Palestine's central role in discussions of conflict, displacement, humanitarian health, and regional politics, this omission warrants consideration.
 
 Several explanations are possible. International datasets do not always classify Palestine in the same manner as sovereign states, and reporting practices may differ across organizations. In addition, the collection of maternal mortality data depends on administrative, demographic, and surveillance systems that may be affected by political fragmentation, movement restrictions, resource limitations, and ongoing conflict.
 
-The absence of Palestine illustrates a broader challenge within global health research: populations experiencing some of the most significant humanitarian burdens are often among the most difficult to measure.
-
-As a result, data availability should not be mistaken for political neutrality. The countries represented in international datasets are shaped not only by epidemiological realities but also by administrative and geopolitical ones.
-
-Future analyses could explore maternal health outcomes in Palestine using alternative sources, including WHO regional reports, Palestinian Ministry of Health publications, and humanitarian health datasets.
+The absence of Palestine illustrates a broader challenge within global health research: populations experiencing some of the most significant humanitarian burdens are often among the most difficult to measure. As a result, data availability should not be mistaken for political neutrality. The countries represented in international datasets are shaped not only by epidemiological realities but also by administrative and geopolitical ones. Future analyses could explore maternal health outcomes in Palestine using alternative sources, including WHO regional reports, Palestinian Ministry of Health publications, and humanitarian health datasets.
 
 ---
 
@@ -149,8 +121,8 @@ Several limitations should be considered when interpreting these findings.
 
 ## Conclusion
 
-Between 2000 and 2023, maternal mortality declined across most countries included in this analysis. However, countries affected by prolonged conflict consistently experienced higher maternal mortality ratios than regional comparison countries.
+Maternal mortality declined across nearly every country included in this analysis between 2000 and 2023. Despite this progress, countries affected by prolonged conflict consistently reported higher maternal mortality ratios than their regional counterparts.
 
-The results also suggest that conflict alone does not explain maternal health outcomes. Economic crises, health system resilience, demographic pressures, and region-wide disruptions such as the COVID-19 pandemic appear to have shaped maternal mortality trajectories across the region.
+At the same time, the findings suggest that conflict alone cannot explain variation in maternal health outcomes. Countries with very different political and economic circumstances exhibited distinct trajectories, and the increase observed around 2020–2021 points to the importance of broader regional and global disruptions, including the COVID-19 pandemic.
 
-Taken together, these findings underscore the extent to which maternal health is influenced by political and social conditions beyond the healthcare sector itself. Maternal mortality is not only a measure of health system performance; it is also a reflection of stability, governance, infrastructure, and the capacity of societies to protect vulnerable populations during periods of crisis.
+Perhaps the most important takeaway is that maternal health does not exist in isolation, as the trends observed here appear to reflect not only healthcare access, but also the political, economic, and institutional conditions in which healthcare systems operate. Understanding maternal mortality therefore requires looking beyond the health sector itself and considering the broader environments that shape people's lives.
