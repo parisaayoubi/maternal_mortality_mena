@@ -1,7 +1,5 @@
 # Maternal Mortality Trends in Conflict-Affected and Comparison Countries in the Middle East and North Africa (2000–2023)
 
-# Maternal Mortality Trends in Conflict-Affected and Comparison Countries in the Middle East and North Africa (2000–2023)
-
 ## Overview
 
 This project examines maternal mortality trends across selected countries in the Middle East and North Africa (MENA) between 2000 and 2023. Using maternal mortality ratio (MMR) estimates published by Our World in Data and derived from the World Health Organization's Global Health Observatory, I compared countries that experienced prolonged periods of armed conflict with a group of regional comparison countries.
@@ -91,7 +89,7 @@ Lebanon occupies a particularly interesting position within the dataset. Its mat
 
 ### Conflict Is Not the Sole Explanation
 
-The country-level analysis demonstrates substantial variation within both groups. Not all conflict-affected countries follow the same trajectory, nor do all comparison countries. This suggests that maternal mortality is influenced by a complex combination of factors, including conflict exposure, healthcare capacity, governance, economic conditions, demographic pressures, international assistance, and broader public health infrastructure. Therefore, we find that conflict is an important explanatory factor, but not a sufficient one.
+The country-level analysis demonstrates substantial variation within both groups. Not all conflict-affected countries follow the same trajectory, nor do all comparison countries. This suggests that maternal mortality is influenced by a complex combination of factors, including conflict exposure, healthcare capacity, governance, economic conditions, demographic pressures, international assistance, and broader public health infrastructure. Therefore, I found that conflict is an important explanatory factor, but not a sufficient one.
 
 ---
 
@@ -126,3 +124,9 @@ Maternal mortality declined across nearly every country included in this analysi
 At the same time, the findings suggest that conflict alone cannot explain variation in maternal health outcomes. Countries with very different political and economic circumstances exhibited distinct trajectories, and the increase observed around 2020–2021 points to the importance of broader regional and global disruptions, including the COVID-19 pandemic.
 
 Perhaps the most important takeaway is that maternal health does not exist in isolation, as the trends observed here appear to reflect not only healthcare access, but also the political, economic, and institutional conditions in which healthcare systems operate. Understanding maternal mortality therefore requires looking beyond the health sector itself and considering the broader environments that shape people's lives.
+
+## Author
+
+Parisa Ayoubi, MPH
+
+Interests: infectious diseases, the impacts of conflict, health inequities, Middle Eastern and North African populations, and spatial epidemiology.
